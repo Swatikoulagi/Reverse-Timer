@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reverse Timer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="status-bar">   
+  </div>
+  <div class="container">
+    <div class="title">
+      <i class="ri-timer-line"></i>
+    </div>
+
+    <form id="timerForm">
+      <label for="minutes" style="color:white;">Minutes</label><br>
+      <input type="number" name="minutes" id="minutes" required min="1" /><br><br>
+      <button type="submit">Start Timer</button>
+    </form>
+
+    <h2 id="timer">00 : 00</h2>
+  </div>
+
+</body>
+</html>
